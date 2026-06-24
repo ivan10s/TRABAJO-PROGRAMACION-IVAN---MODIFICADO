@@ -1,0 +1,43 @@
+/* Contenedor del carrito */
+#carrito-seccion {
+    min-height: 80vh;
+}
+
+/* Tarjetas de productos en el carrito */
+.card-carrito {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.card-carrito:hover {
+    transform: scale(1.01);
+}
+
+/* Ajuste de la imagen del producto */
+.img-carrito {
+    height: 120px;
+    width: 100%;
+    object-fit: cover; /* Para que no se estire */
+}
+
+/* Tarjeta del resumen (derecha) */
+.card-resumen {
+    border: none;
+    border-radius: 20px;
+    background-color: #f8f9fa;
+    position: sticky;
+    top: 100px; /* Se queda fija al hacer scroll */
+}
+
+/* Botón de finalizar */
+.btn-danger {
+    background: linear-gradient(45deg, #ff4757, #ff6b81);
+    border: none;
+    font-weight: bold;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(45deg, #e84118, #ff4757);
+}

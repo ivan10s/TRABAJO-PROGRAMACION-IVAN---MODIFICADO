@@ -1,0 +1,35 @@
+<h1>Carrito</h1>
+
+@if (carritoCompleto) {
+        <table class="table">
+<thead>
+    <tr>
+      <th scope="col">Nombre</th>
+      <th scope="col">Categoria</th>
+      <th scope="col">Precio</th>
+      <th scope="col">Cantidad</th>
+    </tr>
+  </thead>
+  <tbody class="table-group-divider">
+  @for (p of carritoCompleto; track p.id) {
+    <tr>
+      <td>{{p.nombre}}</td>
+      <td>{{p.categoria}}</td>
+      <td>{{p.precio*p.cantidad}}</td>
+      <td>
+<button (click)="disminuir(p.id)" style="background-color: rgb(49, 49, 241); color: white;"><b>-</b></button>
+{{p.cantidad}}
+<button (click)="aumentar(p.id)" style="background-color: rgb(49, 49, 241); color: white;"><b>+</b></button>
+<button (click)="eliminar(p.id)" style="background-color: rgb(248, 74, 74); color: white;margin-left: 10px;">X</button>
+<button (click)="comprar(p.id,p.nombre)" style="background-color: rgb(52, 212, 240);border-radius: 5px;margin-left: 15px;">COMPRAR</button>
+      </td>  
+    </tr>
+    
+    }
+  </tbody>
+
+
+      </table>
+
+  }
+

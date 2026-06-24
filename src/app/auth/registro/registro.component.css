@@ -1,0 +1,61 @@
+/* Contenedor principal con fondo */
+.hero-registro {
+background-color: #90e0ef;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* La tarjeta del formulario */
+.registro-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 25px;
+    max-width: 500px;
+    width: 100%;
+    backdrop-filter: blur(10px);
+}
+
+/* Estilo de las etiquetas */
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #444;
+    margin-left: 5px;
+}
+
+/* Inputs elegantes */
+.custom-input {
+    border-radius: 12px;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    background-color: #fff;
+    border-color: #ff4757;
+    box-shadow: 0 0 0 0.25rem rgba(255, 71, 87, 0.1);
+    outline: none;
+}
+
+/* Botón con degradado */
+.btn-registro-submit {
+    background: linear-gradient(45deg, #ff4757, #ff6b81);
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-registro-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);
+    color: white;
+}
+

@@ -1,0 +1,28 @@
+<h1>Favoritos</h1>
+
+@if (favoritos) {
+        <table class="table">
+<thead>
+    <tr>
+      <th scope="col">Nombre</th>
+      <th scope="col">Categoria</th>
+      <th scope="col">Precio</th>
+    </tr>
+  </thead>
+
+  <tbody class="table-group-divider">
+  @for (p of favoritos; track p.id) {
+    <tr>
+      <td>{{p.nombre}}</td>
+      <td>{{p.categoria}}</td>
+      <td>{{p.precio}}</td>
+      <button (click)="eliminarFavoritos(p.id)">✖️</button>
+      <button (click)="agregarCarritos(p,p.id)">🛒</button>
+      
+    </tr>
+    
+    }
+  </tbody>
+</table>
+}
+

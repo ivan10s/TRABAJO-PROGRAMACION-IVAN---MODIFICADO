@@ -1,0 +1,10 @@
+@for (p of Productos; track p.id) {
+    <div class="card" style="gap: 5px; margin: 10px; background-color: black;">
+        <img [src]="p.imagen">
+        <h2 style="color: white;">{{p.nombre}}</h2>
+        <h2 style="color: white;">${{p.precio}}</h2>
+
+        <button (click)="agregarCarrito(p, p.id)" style="border-radius: 50px;background-color: rgb(218, 236, 49);">🛒</button>
+        <button (click)="agregarFavoritos(p, p.id)" style="border-radius: 50px; background-color: rgb(245, 179, 79);">❤️</button>
+    </div>
+}

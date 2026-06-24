@@ -1,0 +1,45 @@
+<header>
+  <nav class="navbar navbar-expand-lg navcolor fixed-top">
+    <div class="container-fluid">
+      
+      <a class="navbar-brand imagen" href="#">
+        <img src="assets/3dgifmaker89076.gif" alt="Logo" width="60" height="60">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContenido">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navContenido">
+        
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" routerLink="/inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" routerLink="/producto">Producto</a></li>
+          <li class="nav-item"><a class="nav-link" routerLink="/ofertas">Ofertas</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Carrito y Favoritos</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" routerLink="/carrito">Ver Carrito</a></li>
+              <li><a class="dropdown-item" routerLink="/favoritos">Ver Favoritos</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" routerLink="/contacto">Contacto</a></li>
+          <!--<li class="nav-item"><a class="nav-link" routerLink="/compra">Compra</a></li> -->
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <div id="buscador" class="d-flex align-items-center">
+            <input class="form-control form-control-sm" type="search" placeholder="Buscar...">
+            <button class="btn btn-sm" type="submit">🔎</button>
+          </div>
+          
+          <button class="btn btn-login" routerLink="/inicios">Entrar</button>
+          <button class="btn btn-registro" routerLink="/registro">Registro</button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div style="height: 90px;"></div>

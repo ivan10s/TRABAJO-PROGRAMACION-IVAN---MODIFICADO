@@ -1,0 +1,52 @@
+/* Fuente general */
+body {
+    background-color: #f4f4f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section (Bienvenida) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('/assets/fotofondojuego.avif');
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+}
+
+.carrusel-img {
+    height: 600px;      /* Altura fija para todas */
+    object-fit: cover;  /* IMPORTANTE: Esto evita que se estiren */
+    object-position: center;
+}
+
+/* Estilo de los textos sobre el carrusel */
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 20px;
+    bottom: 50px;
+}
+
+.carousel-caption h3 {
+    font-weight: bold;
+    color: #ff4757;
+}
+
+/* Tarjetas de categorías */
+.categoria-card {
+    transition: transform 0.3s ease, background 0.3s ease;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.categoria-card:hover {
+    transform: translateY(-10px);
+    background: #ff4757  /* Rojo al pasar el mouse */
+}
+
+/* Ajustes para móviles */
+@media (max-width: 768px) {
+    .carrusel-img {
+        height: 350px;
+    }
+}
